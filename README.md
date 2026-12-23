@@ -9,6 +9,8 @@
 
 **SharpAPI Product Categorization** automatically assigns products to relevant categories based on their descriptions. Streamlines catalog management and improves product discoverability.
 
+Learn more about the [Product Categorization API](https://sharpapi.com/en/catalog/ai/e-commerce/product-categorization) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -151,6 +153,12 @@ For detailed API specifications, refer to:
 - [@sharpapi/sharpapi-node-product-intro](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-intro)
 - [@sharpapi/sharpapi-node-product-description](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-description)
 - [@sharpapi/sharpapi-node-generate-keywords](https://www.npmjs.com/package/@sharpapi/sharpapi-node-generate-keywords)
+
+Related APIs on SharpAPI.com:
+
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
+- [Product Review Sentiment Checker API](https://sharpapi.com/en/catalog/ai/e-commerce/product-review-sentiment-checker)
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
 
 ---
 
